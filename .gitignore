@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# etcd runtime data (downloaded/generated, not source)
+default.etcd/
+etcd.exe
+etcdctl.exe
+etcd_extracted/
+etcd.zip
+
+# Logs
+*.log
+.last_seen_rev_config
